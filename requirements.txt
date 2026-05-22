@@ -1,0 +1,11 @@
+pymupdf
+python-docx
+openai
+langchain
+langchain-openai
+sentence-transformers
+scikit-learn
+streamlit
+pydantic
+python-dotenv
+psycopg2-binary
